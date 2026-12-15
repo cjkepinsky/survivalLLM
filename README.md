@@ -1,10 +1,14 @@
 # SurvivalLLM
 
+**Język:** Polski | [English](README.en.md)
+
 Lokalna biblioteka wiedzy na czas blackoutu, awarii infrastruktury i innych sytuacji kryzysowych. Projekt łączy podręczniki PDF z lokalnym modelem językowym i RAG (Retrieval-Augmented Generation), tak aby po przygotowaniu zasobów można było korzystać z nich bez Internetu.
 
 Zakres: budownictwo i naprawy, izolacja, ogrzewanie, paliwa, energetyka i elektronika, woda, pierwsza pomoc, rolnictwo, konserwacja żywności, nauki przyrodnicze i techniczne. Materiały są głównie po polsku i angielsku, niektóre w innych językach.
 
 **Repozytorium zawiera kod i dokumentację, nie podręczniki, modele ani bazę wektorową.** Dostęp do Internetu jest wymagany na etapie instalacji i pobierania danych. Sama lokalna instalacja nie gwarantuje prawidłowych odpowiedzi ani działania podczas zaniku zasilania.
+
+**Rozmiar biblioteki PDF: około 161 GB (szacunek).** Zalecany dysk SSD: co najmniej 500 GB, a przy dodatkowych kopiach i dużym indeksie RAG – 1 TB. Rozmiar rzeczywistych pobrań zależy od wybranych źródeł; skrypt nie pobiera automatycznie wszystkich bibliotek offline.
 
 ## 1. Architektura
 
@@ -54,7 +58,7 @@ Oficjalne wymagania: [AnythingLLM Desktop](https://docs.anythingllm.com/installa
 git clone https://github.com/cjkepinsky/survivalLLM.git
 cd survivalLLM
 python3 --version
-python3 download_survival_pdfs_v2_1.py --help
+python3 download_pdfs.py --help
 ```
 
 Windows (PowerShell): zamiast `python3` używaj `py -3` lub `python`, zależnie od instalacji. Pozostałe argumenty są takie same.
@@ -62,32 +66,32 @@ Windows (PowerShell): zamiast `python3` używaj `py -3` lub `python`, zależnie 
 Najpierw wyświetl 64 dodatkowe źródła bez dostępu do Internetu i sprawdź ostatni pakiet pięciu PDF-ów:
 
 ```bash
-python3 download_survival_pdfs_v2_1.py --list-sources
-python3 download_survival_pdfs_v2_1.py --new-only --dry-run
-python3 download_survival_pdfs_v2_1.py --new-only
+python3 download_pdfs.py --list-sources
+python3 download_pdfs.py --new-only --dry-run
+python3 download_pdfs.py --new-only
 ```
 
 Domyślna kolekcja (pierwotny zestaw DIY oraz dodatkowe źródła PDF i ograniczone katalogi):
 
 ```bash
-python3 download_survival_pdfs_v2_1.py
+python3 download_pdfs.py
 ```
 
 Najszerszy dostępny tryb skryptu, wymagający większego dysku (pełny katalog ATL i opcjonalny ZIP Last Light, nadal nie oznacza wszystkich ZIM ani wszystkich źródeł z Internetu):
 
 ```bash
-python3 download_survival_pdfs_v2_1.py --full-atl --include-zip
+python3 download_pdfs.py --full-atl --include-zip
 ```
 
 Użycie dysku zewnętrznego, najlepiej poza repozytorium:
 
 ```bash
-python3 download_survival_pdfs_v2_1.py --output /mnt/knowledge/SurvivalLLM
+python3 download_pdfs.py --output /mnt/knowledge/SurvivalLLM
 # macOS: np. --output /Volumes/Knowledge/SurvivalLLM
 ```
 
 ```powershell
-py -3 download_survival_pdfs_v2_1.py --output 'D:\SurvivalLLM'
+py -3 download_pdfs.py --output 'D:\SurvivalLLM'
 ```
 
 ### Parametry CLI
@@ -271,7 +275,7 @@ Stan dokumentacji: 15.12.2026.
 
 | Element | Status |
 |---|---|
-| Downloader | v2.1; zachowany bez zmian |
+| Downloader | v2.1; kod bez zmian, nowa nazwa `download_pdfs.py` |
 | Python | 3.13.5 — sprawdzono składnię, CLI i 9 testów offline na Linuxie |
 | Python 3.9+ | Deklarowana kompatybilność kodu, nie pełna macierz testów |
 | AnythingLLM Desktop | Używany w lokalnych próbach projektu 09.12.2026; dokładnego numeru wersji nie udokumentowano |
@@ -287,7 +291,7 @@ Dokładną wersję AnythingLLM odczytaj z ekranu About / informacji o aplikacji 
 ### Testy downloadera
 
 ```bash
-python3 -m py_compile download_survival_pdfs_v2_1.py
+python3 -m py_compile download_pdfs.py
 python3 -m unittest discover -s tests -v
 ```
 

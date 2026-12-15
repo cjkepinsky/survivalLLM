@@ -1,0 +1,64 @@
+SurvivalLLM Personal Non-Commercial Use License
+Version 1.0
+
+Copyright (c) 2026 SurvivalLLM contributors.
+All rights not expressly granted are reserved.
+
+1. Scope
+
+This license applies to the original source code, tests and documentation
+of SurvivalLLM, to the extent that the respective copyright holders have
+the right to license them. Third-party components, publications, models,
+datasets and external services are subject to their own terms.
+
+2. Permitted use
+
+The copyright holders grant each natural person a worldwide, royalty-free,
+non-exclusive license to download, install, run, reproduce for personal
+backup, study and modify the project for that person's own private,
+non-commercial purposes, subject to the conditions below.
+
+3. Restrictions
+
+Without separate prior written permission from the relevant copyright
+holders, you may not:
+
+(a) use the project or modified versions for commercial purposes, including
+    paid services, sale, rental, commercial hosting, business operations,
+    professional activities undertaken for remuneration, or integration
+    into a commercial product or service, whether or not a fee is charged
+    specifically for this project;
+(b) use the project on behalf of an organization or for its operations;
+(c) distribute, sublicense or publish copies or modified versions outside
+    the rights expressly granted under this license.
+
+Keep this license and applicable copyright notices with all permitted
+copies. These restrictions do not limit rights independently granted
+by applicable law or by the GitHub Terms of Service, including viewing
+and forking this public repository through GitHub as permitted by those
+terms. A GitHub fork does not independently grant commercial-use rights.
+
+4. Separate permission
+
+For any use outside section 2, request separate written permission from
+the relevant copyright holders via the repository owner:
+https://github.com/cjkepinsky/survivalLLM
+
+5. Termination
+
+The license terminates automatically if you breach its conditions.
+Termination does not affect rights independently available under
+applicable law.
+
+6. Disclaimer
+
+The project is provided "AS IS", without warranties of any kind, express
+or implied, including fitness for a particular purpose, accuracy,
+merchantability and non-infringement. To the maximum extent permitted
+by applicable law, the copyright holders and contributors are not liable
+for damages arising from use of the project. Nothing in this license
+excludes liability or limits rights where such exclusion or limitation
+is prohibited by applicable law.
+
+This is a custom source-available license, not an OSI-approved open
+source license.

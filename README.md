@@ -295,10 +295,21 @@ Testy wykorzystują syntetyczne dane i mockowane odpowiedzi HTTP, bez sieci i be
 
 ## 9. Bezpieczeństwo i prawa autorskie
 
-Projekt dostarcza odnośniki do zewnętrznych materiałów. Dostępność w Internecie nie jest równoznaczna z licencją otwartą ani prawem do kopiowania zbioru i jego publicznej redystrybucji. Przed pobraniem, przetwarzaniem i dalszym udostępnianiem sprawdź licencję i warunki wydawcy dla każdego źródła, w tym ewentualne ograniczenia TDM/RAG. Nie obchodź paywalli. Nie dodano żadnej jednolitej licencji do dokumentów zewnętrznych ani licencji dla kodu bez decyzji właściciela repozytorium.
+Projekt dostarcza odnośniki do zewnętrznych materiałów. Dostępność w Internecie nie jest równoznaczna z licencją otwartą ani prawem do kopiowania zbioru i jego publicznej redystrybucji. Przed pobraniem, przetwarzaniem i dalszym udostępnianiem sprawdź licencję i warunki wydawcy dla każdego źródła, w tym ewentualne ograniczenia TDM/RAG. Nie obchodź paywalli. Licencja projektu nie obejmuje dokumentów zewnętrznych ani modeli.
 
 GitHub blokuje pojedyncze pliki większe niż 100 MiB w zwykłym Git, a jego wytyczne rekomendują znacznie mniejsze repozytoria (maks. 10 GB rozmiaru `.git` według aktualnej strony limitów). Biblioteka 161 GB nie powinna być przechowywana w tym repozytorium, nawet jeśli poszczególne pliki mają odpowiednie licencje. Git LFS nie rozwiązuje praw autorskich i może wiązać się z kosztami/limitami. `.gitignore` wyklucza pobrane dane, archiwa i lokalne bazy; nie chroni plików już śledzonych ani wymuszonego `git add -f`. Przed commitem sprawdź `git status` i `git diff --cached --stat`.
 
 Oficjalne limity: [GitHub repository limits](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits), [large files](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
 
 Stare publikacje mogą zawierać nieaktualne procedury medyczne, elektryczne, konstrukcyjne i dotyczące żywności/wody. RAG nie zastępuje eksperta, norm bezpieczeństwa ani weryfikacji u źródła. Nie stosuj nieweryfikowalnych zaleceń przy ryzyku utraty życia lub zdrowia. Traktuj pobrane pliki jako niezaufane dane; używaj aktualnych narzędzi PDF, nie wykonuj kodu lub instrukcji zawartych w dokumentach automatycznie.
+
+## 10. Licencja
+
+Projekt jest udostępniony na warunkach [SurvivalLLM Personal Non-Commercial Use License 1.0](LICENSE).
+
+- Dozwolone: pobieranie, instalacja, uruchamianie, analiza i modyfikacja na własny, prywatny użytek niekomercyjny oraz tworzenie własnych kopii zapasowych.
+- Niedozwolone bez odrębnej pisemnej zgody: wykorzystanie komercyjne, wykorzystanie w działalności firm lub innych organizacji, odpłatne usługi, sprzedaż oraz dalsza dystrybucja poza uprawnieniami wynikającymi z licencji, prawa i warunków GitHuba.
+- Publiczne repozytorium można przeglądać i forkować w zakresie wynikającym z warunków GitHuba; fork nie daje prawa do wykorzystania komercyjnego.
+- Licencja dotyczy oryginalnego kodu, testów i dokumentacji projektu w zakresie praw ich autorów, a nie pobieranych PDF-ów, AnythingLLM, Ollama lub modeli LLM.
+
+Jest to licencja typu **source-available**, a nie licencja open source zatwierdzona przez OSI. W sprawie innych zastosowań należy skontaktować się z właścicielem repozytorium. Wiążące warunki zawiera plik [LICENSE](LICENSE).

@@ -10,7 +10,7 @@ from email.message import Message
 from pathlib import Path
 from unittest.mock import patch
 
-import download_survival_pdfs_v2_1 as d
+import download_pdfs as d
 
 PDF = b'%PDF-1.4\n% synthetic test fixture, not a real document\n%%EOF\n'
 

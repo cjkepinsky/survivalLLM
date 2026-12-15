@@ -1,0 +1,36 @@
+# Local knowledge corpus and model / RAG storage
+/SurvivalLLM/
+/knowledge/
+/downloads/
+/data/
+/storage/
+*.pdf
+*.PDF
+*.zip
+*.ZIP
+*.zim
+*.ZIM
+*.7z
+*.tar
+*.tar.gz
+*.part
+*.gguf
+*.safetensors
+*.sqlite
+*.sqlite3
+*.db
+*.lance
+*.lancedb/
+download_report*.csv
+additional_sources.csv
+
+# Python and local environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
